@@ -8,7 +8,6 @@ I build e-commerce stores, offline restaurant/retail POS systems, and admin dash
 - [Restaurant POS (works offline)](https://pos-restaurant-demo.abdofr3on4.workers.dev/) — cashier, tables, kitchen screen, shifts, staff roles, invoice log
 - [Clothing Store POS](https://pos-demo.abdofr3on4.workers.dev/) — size-based inventory, barcodes, receipts, day closing
 - [E-commerce Store with Admin Dashboard](https://fr3on.abdofr3on4.workers.dev/) — orders, cash on delivery, loyalty points, discount codes
-- [Pharmacy Marketplace Platform](https://pharmacy-dr-ar.abdofr3on4.workers.dev/) — customer ordering, pharmacy panel, owner dashboard
 - [Gaming Store](https://volt-store.abdofr3on4.workers.dev/) and [Gym Website](https://apex-gym.abdofr3on4.workers.dev/)
 
 ## Portfolio
